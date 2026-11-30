@@ -9,7 +9,8 @@ into day-to-day. This guide covers the few things you need to know.
 ## ✅ 1. Forms (quotes and job applications)
 
 Both forms are sent through **FormSubmit** (free, unlimited submissions) to
-**Richard's Gmail** (the address FormSubmit was activated with). Subject lines tell them apart: **"New Quote
+the company Gmail, **richierichtransportationllc@gmail.com** (moved from Richard's
+personal Gmail on 2026-11-30). Subject lines tell them apart: **"New Quote
 Request"** and **"New Driver Application"**, followed by the details so each
 email stands on its own in Gmail, e.g. "New Quote Request: Tomball, TX →
 Corpus Christi, TX — Acme Steel" (company, or the contact's name if blank) and
@@ -30,9 +31,13 @@ they fit.
 **What visitors see:** after they press send, the page hops to FormSubmit for a
 second and comes right back with a "Got it" message.
 
-**Status: activated.** Both forms use FormSubmit's private code for the inbox
-(`formsubmit.co/c03892670506c031e28539ce68d933c4`), so the email address
-itself isn't visible in the page code.
+**Status: waiting for activation of the company Gmail.** Both forms post to
+`formsubmit.co/richierichtransportationllc@gmail.com`. The first form sent
+after this goes live is not delivered: FormSubmit emails that inbox an
+**Activate** link instead (check spam). Once it's clicked, swap the address in
+both `action` lines for the private code FormSubmit gives, so the address isn't
+visible in the page code. (The old code for Richard's personal Gmail was
+`c03892670506c031e28539ce68d933c4`.)
 
 **To send forms to a different inbox later:**
 1. In `index.html`, put the new email address in both
@@ -174,8 +179,8 @@ Turn on **2-step verification** for all of them and use a unique password:
 - **GitHub** (`rolvera94`): controls the website's content.
 - **GoDaddy**: controls the domain. Also keep **Domain Lock** and
   **auto-renew** on, and keep the GoDaddy account's email and phone current.
-- **Gmail** inboxes: Richard's (form submissions) and
-  `richierichtransportationllc@gmail.com` (shown on the site).
+- **Gmail**: `richierichtransportationllc@gmail.com` (shown on the site and
+  receives every quote and driver application).
 - **Web3Forms** (old form service, no longer used): delete the form or the
   account. Its key is in this repository's history and could be used to send
   spam to Richard's inbox.
